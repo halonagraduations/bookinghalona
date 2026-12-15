@@ -371,6 +371,92 @@ html body #fab{position:fixed!important;left:auto!important;right:20px!important
  html body #pk label.p>svg.pi{width:36px!important;height:36px!important;padding:9px}
 }
 </style>
+<style id=halona-inv>
+html body #ok{max-width:720px;margin:0 auto;padding:4px 0 40px!important;background:none!important;box-shadow:none!important;border:0!important}
+.ok-hd{display:flex;align-items:center;gap:14px;margin:0 0 18px}
+.ok-ic{flex:none;width:52px;height:52px;border-radius:18px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,#22a35a,#5bcf8a);box-shadow:0 12px 26px -12px #22a35a99;animation:okPop .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes okPop{from{transform:scale(.4);opacity:0}}
+.ok-hd h2{margin:0 0 2px!important;font-size:22px!important;letter-spacing:-.01em}
+.ok-hd p{margin:0!important;color:var(--mu);font-size:13.5px;line-height:1.45}
+.inv-doc{background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 1px 2px #0f172a0d,0 24px 50px -24px #0f172a40;border:1px solid color-mix(in srgb,var(--bd) 70%,transparent);animation:ivIn .5s ease}
+@keyframes ivIn{from{transform:translateY(14px);opacity:0}}
+.iv-top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:22px 24px;color:#fff;background:radial-gradient(400px 200px at 100% 0,color-mix(in srgb,var(--ac2) 55%,transparent),transparent 70%),linear-gradient(135deg,#0f1424,color-mix(in srgb,var(--ac) 70%,#0f1424))}
+.iv-brand{display:flex;align-items:center;gap:12px;min-width:0}
+.iv-lg{flex:none;width:44px;height:44px;border-radius:13px;background:#fff;display:grid;place-items:center}.iv-lg img{width:30px;height:30px}
+.iv-brand b{display:block;font-size:16px;line-height:1.2}.iv-brand small{display:block;opacity:.75;font-size:12px;margin-top:2px}
+.iv-no{text-align:right}.iv-no span{display:block;font-size:11px;letter-spacing:.18em;opacity:.7;font-weight:600}.iv-no b{display:block;font-size:15px;margin-top:2px;font-variant-numeric:tabular-nums}.iv-no small{display:block;opacity:.7;font-size:11.5px;margin-top:2px}
+.iv-body{padding:20px 22px 22px;display:grid;gap:14px}
+.iv-lb{display:block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);font-weight:600;margin-bottom:4px}
+.iv-grid{display:grid;grid-template-columns:1fr 170px;gap:12px}
+.iv-box{background:var(--pn);border-radius:16px;padding:14px 16px;min-width:0}
+.iv-nm{display:block;font-size:16px;line-height:1.3;word-break:break-word}
+.iv-meta{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:2px;color:var(--mu);font-size:12.5px}.iv-meta li{overflow:hidden;text-overflow:ellipsis}
+.iv-st{display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.iv-pill{display:inline-block;padding:6px 12px;border-radius:999px;font-weight:700;font-size:12.5px;background:#fde8e8;color:#d93a3f}.iv-pill.ok{background:#dff3e4;color:#1d7a3a}
+.iv-wait{display:block;margin-top:8px;font-size:11.5px;color:var(--mu)}
+.iv-sess{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding:14px 16px;border-radius:16px;border:1px dashed color-mix(in srgb,var(--ac) 35%,var(--bd))}
+.iv-sess b{font-size:13.5px;line-height:1.35}
+.iv-item{border-radius:16px;padding:14px 16px;background:color-mix(in srgb,var(--ac) 7%,var(--card))}
+.iv-ih{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.iv-ih b{font-size:15px}.iv-pr{white-space:nowrap;color:var(--ac)}
+.iv-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.iv-chips span{font-size:11.5px;padding:4px 9px;border-radius:999px;background:var(--card);color:var(--mu)}
+.iv-sum{display:grid;gap:8px;padding:4px 2px 0}
+.iv-row{display:flex;justify-content:space-between;font-size:14px}.iv-row span{color:var(--mu)}.iv-paid{color:#1d7a3a}
+.iv-prog{height:6px;border-radius:9px;background:var(--pn);overflow:hidden;margin-top:4px}.iv-prog i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--ac),var(--ac2))}
+.iv-pc{font-size:11.5px;color:var(--mu)}
+.iv-due{display:flex;justify-content:space-between;align-items:center;margin-top:6px;padding:14px 16px;border-radius:16px;color:#fff;background:linear-gradient(135deg,#0f1424,color-mix(in srgb,var(--ac) 75%,#0f1424))}
+.iv-due span{font-weight:600;font-size:13px;opacity:.9}.iv-due b{font-size:20px;letter-spacing:-.01em}
+.iv-due.ok{background:linear-gradient(135deg,#1d7a3a,#5bb377)}
+.iv-rk{background:var(--pn);border-radius:14px;padding:12px 14px}.iv-rks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.iv-rk small{display:block;color:var(--ac);font-weight:700;font-size:11px}.iv-rk b{display:block;font-size:15px;letter-spacing:.02em}.iv-rk span{display:block;color:var(--mu);font-size:12px}
+.iv-foot{margin:2px 0 0!important;text-align:center;color:var(--mu);font-size:12px}
+html body #ok .is-dl{display:flex!important;align-items:center;justify-content:center;gap:8px;margin:16px 0 0!important;height:52px;border-radius:999px!important;background:var(--ink)!important;color:var(--on-ink)!important;font-weight:600;text-decoration:none;border:0!important}
+html body #ok .is-lihat{display:block;text-align:center;margin:10px 0 0;font-size:13px}
+html body #ok #wa{display:flex!important;align-items:center;justify-content:center;gap:8px;margin-top:10px!important;height:52px;border-radius:999px!important;background:#22a35a!important;color:#fff!important;text-decoration:none}
+@media(max-width:600px){
+ .iv-top{padding:18px;flex-wrap:wrap}.iv-no{text-align:left;width:100%;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.iv-no b,.iv-no small{margin:0}
+ .iv-body{padding:16px}.iv-grid{grid-template-columns:1fr}
+ .iv-st{flex-direction:row;align-items:center;justify-content:space-between}.iv-st .iv-lb{display:none}.iv-wait{margin:0}
+ .iv-due b{font-size:18px}
+}
+html body .iv-top small,html body .iv-top span{color:#ffffffc7!important;opacity:1!important}
+html body .iv-top b{color:#fff!important}
+body:has(#ok:not([hidden])) #brand,body:has(#ok:not([hidden])) #stepper{display:none!important}
+html body #ok{margin-top:18px!important}
+
+.iv-tbl{border:1px solid color-mix(in srgb,var(--bd) 85%,transparent);border-radius:16px;overflow:hidden}
+.iv-th{display:flex;justify-content:space-between;padding:10px 16px;background:var(--pn);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);font-weight:700}
+.iv-tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start;padding:14px 16px;border-bottom:1px solid color-mix(in srgb,var(--bd) 85%,transparent)}
+.iv-td b{display:block;font-size:14.5px;margin-bottom:8px}
+.iv-amt{font-size:14.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.iv-ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.iv-ul li{position:relative;padding-left:16px;font-size:12.8px;line-height:1.45;color:color-mix(in srgb,var(--tx) 72%,var(--mu))}
+.iv-ul li:before{content:'';position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--ac)}
+.iv-tf{display:grid;gap:8px;padding:14px 16px;background:color-mix(in srgb,var(--pn) 55%,var(--card))}
+.iv-tf .iv-row b{font-variant-numeric:tabular-nums}
+.iv-due{margin-top:0!important}
+</style>
+<style id=halona-morph>
+#ld .ld-in{position:relative}
+#ld .ld-ck{display:none}
+#ld.ld-ok .ld-in{width:96px!important;height:96px!important;min-width:0!important;max-width:none!important;padding:0!important;border-radius:50%!important;overflow:hidden;background:linear-gradient(135deg,#22a35a,#5bcf8a)!important;box-shadow:0 20px 50px -18px #22a35aaa!important;transition:width .55s cubic-bezier(.65,0,.25,1.15),height .55s cubic-bezier(.65,0,.25,1.15),border-radius .45s ease,background .35s ease .1s,box-shadow .4s}
+#ld.ld-ok .ld-in>*:not(.ld-ck){opacity:0!important;transition:opacity .18s}
+#ld.ld-ok .ld-ck{display:grid;place-items:center;position:absolute;inset:0;color:#fff;view-transition-name:okmark;animation:ckPop .4s .45s cubic-bezier(.2,1.5,.4,1) both}
+#ld.ld-ok .ld-ck path{stroke-dasharray:24;stroke-dashoffset:24;animation:ckDraw .4s .6s ease forwards}
+#ld.ld-out{opacity:0;transition:opacity .25s}
+@keyframes ckPop{from{transform:scale(.3);opacity:0}}
+@keyframes ckDraw{to{stroke-dashoffset:0}}
+#ok:not([hidden]) .ok-ic{view-transition-name:okmark}
+::view-transition-group(okmark){animation-duration:.6s;animation-timing-function:cubic-bezier(.65,0,.25,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
+.iv-body>*{animation:ivIn .5s ease both}
+.iv-body>*:nth-child(1){animation-delay:.15s}.iv-body>*:nth-child(2){animation-delay:.22s}.iv-body>*:nth-child(3){animation-delay:.29s}.iv-body>*:nth-child(4){animation-delay:.36s}.iv-body>*:nth-child(5){animation-delay:.43s}.iv-body>*:nth-child(6){animation-delay:.5s}
+.ok-hd h2,.ok-hd p{animation:ivIn .5s .1s ease both}
+@media print{
+ body *{visibility:hidden!important}
+ .inv-doc,.inv-doc *{visibility:visible!important;animation:none!important}
+ .inv-doc{position:absolute;left:0;top:0;width:100%;box-shadow:none!important;border:0!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
 </head><body><header class="bar"><div class="in"><span class="merek"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22465%20321%201000%201000%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20stroke-width%3D%2239%22%20d%3D%22M849.5%201235.3A430%20430%200%201%201%201093.7%201231.4%22/%3E%3Cpath%20stroke-width%3D%2254.5%22%20d%3D%22M831.5%20590V775M831.5%201036V852H1020M1098.5%20590V1036%22/%3E%3C/svg%3E" alt="Logo Halona"><span class="tulis" role="img" aria-label="Halona"><svg class="w1" viewBox="325 1339 1271 215" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M350.5 1353V1427M348.7 1540L350.7 1461H430M464.5 1353V1540M593 1434L628 1353.5L715 1540M546.5 1540L577 1471H643M783 1353V1540M820 1540H931M974.5 1424.5A87 91 0 0 1 1144.5 1424.5M974 1466A87 91 0 0 0 1145 1466M1222 1540V1355L1270 1438M1288 1466L1333 1540L1334 1357M1460 1434L1495.5 1353.5L1582 1540M1414.5 1540L1445 1471H1511"/></svg></span></span><span class="tag">Form booking</span></div></header><div class="app"><main>
 <div class="brand" id="brand"><div class="bl"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22465%20321%201000%201000%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20stroke-width%3D%2239%22%20d%3D%22M849.5%201235.3A430%20430%200%201%201%201093.7%201231.4%22/%3E%3Cpath%20stroke-width%3D%2254.5%22%20d%3D%22M831.5%20590V775M831.5%201036V852H1020M1098.5%20590V1036%22/%3E%3C/svg%3E" alt="Logo Halona"><div><small>Booking sesi foto wisuda</small><h1>Halona<br>Graduations</h1></div></div>
 <div class="wm"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22465%20321%201000%201000%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20stroke-width%3D%2239%22%20d%3D%22M849.5%201235.3A430%20430%200%201%201%201093.7%201231.4%22/%3E%3Cpath%20stroke-width%3D%2254.5%22%20d%3D%22M831.5%20590V775M831.5%201036V852H1020M1098.5%20590V1036%22/%3E%3C/svg%3E" alt="Logo Halona"></div></div><ol class="stepper" id="stepper"><li><button type="button" data-go="1"><i><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx='12' cy='8' r='4'/><path d='M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7'/></svg><svg class="c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M5 12.500l4.500 4.500L19 7.500'/></svg></i><span>Data diri</span></button></li><li><button type="button" data-go="2"><i><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='3' y='5' width='18' height='16' rx='3'/><path d='M3 10h18M8 3v4M16 3v4'/></svg><svg class="c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M5 12.500l4.500 4.500L19 7.500'/></svg></i><span>Jadwal</span></button></li><li><button type="button" data-go="3"><i><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='3' y='9' width='18' height='12' rx='2'/><path d='M12 9v12M3 13h18M12 9C8 9 7 4 10 4s2 5 2 5zm0 0c4 0 5-5 2-5s-2 5-2 5z'/></svg><svg class="c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M5 12.500l4.500 4.500L19 7.500'/></svg></i><span>Paket</span></button></li><li><button type="button" data-go="4"><i><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='2.500' y='5' width='19' height='14' rx='3'/><path d='M2.500 10h19M6.500 15h4'/></svg><svg class="c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M5 12.500l4.500 4.500L19 7.500'/></svg></i><span>DP &amp; konfirmasi</span></button></li></ol>
@@ -384,7 +470,7 @@ html body #fab{position:fixed!important;left:auto!important;right:20px!important
 <label class="w">Bukti transfer (JPG, PNG, atau PDF, maks 5 MB)<input id="bukti" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" required></label></div>
 <input type="hidden" name="selesai"><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 </section><div class="aksi"><button type="button" id="back" class="sek">Kembali</button><button type="button" id="next">Lanjut</button></div></div><aside><section><h2><i class="tile k"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6'/></svg></i>Ringkasan</h2><div id="sum"></div><button id="kirim">Kirim booking</button><p id="hint" aria-live="polite"></p><div id="err" role="alert"></div></section></aside></form>
-<section id="ok" hidden><h2>Booking terkirim</h2><p>Admin akan mengecek data dan bukti DP kamu. Jadwal belum pasti sampai dikonfirmasi.</p><a class="btn" id="wa" target="_blank" rel="noopener"><svg class="wai" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Konfirmasi lewat WhatsApp</a></section>
+<section id="ok" hidden><div class="ok-hd"><i class="ok-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><div><h2>Booking terkirim!</h2><p>Admin akan mengecek data dan bukti DP kamu. Jadwal pasti setelah dikonfirmasi admin.</p></div></div><a class="btn" id="wa" target="_blank" rel="noopener"><svg class="wai" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Konfirmasi lewat WhatsApp</a></section>
 <div class="kaki"><small>© 2026 · Halona Graduations</small></div></main></div>
 <div id="ld" hidden role="status" aria-live="polite"><div class="ld-in"><div class="ld-logo"><svg viewBox="465 321 1000 1000" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" stroke-width="39" d="M849.5 1235.3A430 430 0 1 1 1093.7 1231.4"/><path pathLength="1" stroke-width="54.5" d="M831.5 590V775M831.5 1036V852H1020M1098.5 590V1036"/></svg></div>
 <h3>Memproses booking kamu</h3><p id="ldS"></p><div class="ld-bar"><i></i></div><ol class="ld-st"><li>Unggah bukti</li><li>Simpan jadwal</li><li>Buat invoice</li></ol><small>Mohon jangan tutup halaman ini</small></div></div>
@@ -409,7 +495,7 @@ function applyPal(raw){let p=null;try{p=JSON.parse(raw||'null')}catch(e){}if(!p|
  for(const k in v)document.documentElement.style.setProperty(k,v[k])}
 try{applyPal(localStorage.getItem('hl_pal'))}catch(e){}
 function warna(){const ac=(getComputedStyle(document.documentElement).getPropertyValue('--ac')||'#4f7aba').trim();return{AC:ac,BL:mixHex(ac,'#0b1020',.5),LT:mixHex(ac,'#ffffff',.4)}}
-let C={packages:[{"nama": "Sakura", "harga": 350000, "desc": "60 Menit; 1 Fotografer; Personal, Keluarga, Teman; 20 Edited Photos; All File on Google Drive"}, {"nama": "Samellia", "harga": 450000, "desc": "90 Menit; 1 Fotografer; Personal, Keluarga, Teman; 30 Edited Photos; All File on Google Drive"}, {"nama": "Video Reels", "harga": 550000, "desc": "45 Menit; 1 Videografer; 1 Look; Reels 30-45 Detik (1x Revisi); All File on Google Drive"}, {"nama": "Video Cinematic", "harga": 1000000, "desc": "60 Menit; 1 Videografer; 1 Look; Video Cinematic 1-2 Menit (1x Revisi); All File on Google Drive"}, {"nama": "Strobist Pre-Post Graduation", "harga": 600000, "desc": "90 Menit; 1 Fotografer; Personal, Keluarga, Teman; 30 Edited Photos; All File on Google Drive"}, {"nama": "Strobist & Reels Pre-Post Graduation", "harga": 1000000, "desc": "120 Menit; 1 Fotografer; Personal, Keluarga, Teman; 40 Edited Photos; Reels 30-45 Detik (1x Revisi); All File on Google Drive"}, {"nama": "Photo & Reels", "harga": 750000, "desc": "90 Menit; 1 Fotografer; Personal, Keluarga, Teman; 30 Edited Photos; Reels 30-45 Detik (1x Revisi); All File on Google Drive"}, {"nama": "Photo & Cinematic", "harga": 1500000, "desc": "120 Menit; 1 Fotografer; Personal, Keluarga, Teman; 30 Edited Photos; Video Cinematic 1-2 Menit (1x Revisi); All File on Google Drive"}, {"nama": "Couple Garbera", "harga": 450000, "desc": "60 Menit; 1 Fotografer; 2 Wisudawan; Personal, Couple; 20 Edited Photos; All File on Google Drive"}, {"nama": "Couple Kenanga", "harga": 600000, "desc": "90 Menit; 1 Fotografer; 2 Wisudawan; Personal, Couple; 35 Edited Photos; All File on Google Drive"}, {"nama": "Group Violet", "harga": 500000, "desc": "60 Menit; 1 Fotografer; Maks 5 Wisudawan (+100rb/orang); Personal, Group; 20 Edited Photos; All File on Google Drive"}, {"nama": "Group Dahlia", "harga": 600000, "desc": "90 Menit; 1 Fotografer; Maks 5 Wisudawan (+100rb/orang); Personal, Group; 35 Edited Photos; All File on Google Drive"}],wa:'',rekening:'Hubungi admin',dp:100000};
+let C={packages:[{"nama": "Sakura", "harga": 350000, "desc": "60 Menit; 1 Fotografer; Personal, Keluarga, Teman; 20 Edited Photos; All File on Google Drive"}, {"nama": "Samellia", "harga": 450000, "desc": "90 Menit; 1 Fotografer; Personal, Keluarga, Teman; 30 Edited Photos; All File on Google Drive"}, {"nama": "Video Reels", "harga": 550000, "desc": "45 Menit; 1 Videografer; 1 Look; Reels 30-45 Detik (1x Revisi); All File on Google Drive"}, {"nama": "Video Cinematic", "harga": 1000000, "desc": "60 Menit; 1 Videografer; 1 Look; Video Cinematic 1-2 Menit (1x Revisi); All File on Google Drive"}, {"nama": "Strobist Pre-Post Graduation", "harga": 600000, "desc": "90 Menit; 1 Fotografer; Personal, Keluarga, Teman; 30 Edited Photos; All File on Google Drive"}, {"nama": "Strobist & Reels Pre-Post Graduation", "harga": 1000000, "desc": "120 Menit; 1 Fotografer; Personal, Keluarga, Teman; 40 Edited Photos; Reels 30-45 Detik (1x Revisi); All File on Google Drive"}, {"nama": "Photo & Reels", "harga": 750000, "desc": "90 Menit; 1 Fotografer; Personal, Keluarga, Teman; 30 Edited Photos; Reels 30-45 Detik (1x Revisi); All File on Google Drive"}, {"nama": "Photo & Cinematic", "harga": 1500000, "desc": "120 Menit; 1 Fotografer; Personal, Keluarga, Teman; 30 Edited Photos; Video Cinematic 1-2 Menit (1x Revisi); All File on Google Drive"}, {"nama": "Couple Garbera", "harga": 450000, "desc": "60 Menit; 1 Fotografer; 2 Wisudawan; Personal, Couple; 20 Edited Photos; All File on Google Drive"}, {"nama": "Couple Kenanga", "harga": 600000, "desc": "90 Menit; 1 Fotografer; 2 Wisudawan; Personal, Couple; 35 Edited Photos; All File on Google Drive"}, {"nama": "Group Violet", "harga": 500000, "desc": "60 Menit; 1 Fotografer; Maks 5 Wisudawan (+100rb/orang); Personal, Group; 20 Edited Photos; All File on Google Drive"}, {"nama": "Group Dahlia", "harga": 600000, "desc": "90 Menit; 1 Fotografer; Maks 5 Wisudawan (+100rb/orang); Personal, Group; 35 Edited Photos; All File on Google Drive"}],wa:'',rekening:'BCA 6975391195 a.n. Hasby Maskhur Setyawan',dp:100000};
 function tampil(){$('#rek').textContent=C.rekening;const m=$('[name=masuk]');m.dataset.min=C.dp;m.placeholder='Minimal '+rp(C.dp);
  $('#pk').replaceChildren(...C.packages.map(p=>{const l=document.createElement('label');l.className='p';
  l.innerHTML='<input type="radio" name="paket" required><div><b><span></span><span></span></b><small></small></div>';
@@ -464,8 +550,8 @@ $('#f').onsubmit=async e=>{e.preventDefault();const b=$('#kirim'),er=$('#err'),f
  const pk=C.packages.find(p=>p.nama===d.paket);d.harga=pk?pk.harga:0;
  try{d.file=await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(file)});
   loading(1,1);const j=await(await fetch(API,{method:'POST',body:JSON.stringify({action:'book',data:d})})).json();if(!j.ok)throw Error(j.error);loading(1,2);
-  $('#wa').href='https://wa.me/'+String(C.wa).replace(/\D/g,'')+'?text='+encodeURIComponent(`Halo Halona, saya ${d.nama} sudah booking paket ${d.paket} tanggal ${d.tgl} jam ${d.pukul}. Kode: ${j.id}`);
-  e.target.hidden=true;$('#ok').hidden=false;await invoice(d,j.id);loading(0);scrollTo(0,0)}
+  $('#wa').href='https://wa.me/'+String(C.wa).replace(/\D/g,'')+'?text='+encodeURIComponent(`Halo Halona, saya ${d.nama} sudah booking paket ${d.paket} tanggal ${d.tgl} jam ${String(d.pukul).replace(':','.')}${d.selesai?'–'+d.selesai:''} WIB. Kode: ${j.id}`);
+  await invoice(d,j.id);await morphDone(()=>{e.target.hidden=true;$('#ok').hidden=false})}
  catch(x){loading(0);er.textContent=x.message+' (Jika ragu sudah terkirim, tanyakan admin sebelum mengirim ulang.)';b.disabled=false;b.textContent='Kirim booking'}};
 const IDR=n=>'Rp'+Math.round(num(n)).toLocaleString('id-ID'),H=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const LOGO_SVG=c=>'<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="465 321 1000 1000" fill="none" stroke="'+c+'" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="39" d="M849.5 1235.3A430 430 0 1 1 1093.7 1231.4"/><path stroke-width="54.5" d="M831.5 590V775M831.5 1036V852H1020M1098.5 590V1036"/></svg>';
@@ -481,16 +567,49 @@ function loading(on,step){const o=$('#ld');if(!o)return;o.hidden=!on;document.bo
  [...o.querySelectorAll('li')].forEach((li,i)=>li.className=i<step?'done':i==step?'on':'');
  o.querySelector('.ld-bar i').style.width=Math.round((step+.6)/3*100)+'%';
  $('#ldS').textContent=['Mengunggah bukti transfer…','Menyimpan booking ke jadwal…','Menyusun invoice kamu…'][step]||''}
+function loadJsPDF(){const U=['https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js','https://unpkg.com/jspdf@2.5.1/dist/jspdf.umd.min.js','https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'];
+ const one=u=>new Promise(ok=>{const sc=document.createElement('script');sc.src=u;const t=setTimeout(()=>ok(),8000);sc.onload=()=>{clearTimeout(t);ok()};sc.onerror=()=>{clearTimeout(t);ok()};document.head.append(sc)});
+ return U.reduce((pr,u)=>pr.then(()=>window.jspdf?0:one(u)),Promise.resolve())}
+async function morphDone(show){const ld=$('#ld'),wait=ms=>new Promise(r=>setTimeout(r,ms)),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const fin=()=>{show();loading(0);ld&&ld.classList.remove('ld-ok');const c=ld&&ld.querySelector('.ld-in');if(c)c.removeAttribute('style');scrollTo(0,0)};
+ if(!ld||ld.hidden||rm){fin();return}
+ const c=ld.querySelector('.ld-in');if(!c.querySelector('.ld-ck'))c.insertAdjacentHTML('beforeend','<i class="ld-ck"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>');
+ const r=c.getBoundingClientRect();c.style.width=r.width+'px';c.style.height=r.height+'px';c.offsetWidth;
+ ld.classList.add('ld-ok');await wait(1100);
+ if(document.startViewTransition){try{await document.startViewTransition(fin).finished}catch(e){}}else{ld.classList.add('ld-out');await wait(250);fin();ld.classList.remove('ld-out')}}
 async function invoice(d,id){
  const sisa=Math.max((+d.harga||0)-(+d.masuk||0),0),lunas=sisa<=0,no='INV-'+String(d.tgl).replace(/-/g,'')+'-'+String(id).slice(-3).toUpperCase(),
   tglL=new Date(d.tgl+'T00:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}),
-  card=document.createElement('div');card.className='inv-sum';
- card.innerHTML=`<div class="is-h"><b>Ringkasan booking</b><small>${H(no)}</small></div>
- <dl><dt>Nama</dt><dd>${H(d.nama)}</dd><dt>Paket</dt><dd>${H(d.paket)}</dd><dt>Jadwal</dt><dd>${H(tglL)}, ${H(String(d.pukul).replace(':','.'))}${d.selesai?' – '+H(d.selesai):''} WIB</dd><dt>Harga paket</dt><dd>${IDR(d.harga)}</dd><dt>DP ditransfer</dt><dd>${IDR(d.masuk)}</dd></dl>
- <div class="is-k ${lunas?'ok':''}"><span>${lunas?'LUNAS':'KEKURANGAN BAYAR'}</span><b>${lunas?'Terima kasih':IDR(sisa)}</b></div>`;
+  card=document.createElement('div');card.className='inv-doc';
+ const lg=(document.querySelector('.merek img')||{}).src||'',jam=H(String(d.pukul).replace(':','.'))+(d.selesai?' – '+H(d.selesai):'')+' WIB',
+  fit=((C.packages.find(p=>p.nama===d.paket)||{}).desc||'').split(';').map(x=>x.trim()).filter(Boolean),
+  rk=rekList(),hari=new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}),
+  pct=+d.harga?Math.min(100,Math.round((+d.masuk||0)/(+d.harga)*100)):0;
+ card.innerHTML=`<header class="iv-top"><div class="iv-brand">${lg?`<span class="iv-lg"><img src="${lg}" alt=""></span>`:''}<div><b>Halona Graduations</b><small>${C.wa?'WA '+H(C.wa):'Foto wisuda'}</small></div></div>
+  <div class="iv-no"><span>INVOICE</span><b>${H(no)}</b><small>${H(hari)}</small></div></header>
+ <div class="iv-body">
+  <div class="iv-grid">
+   <div class="iv-box"><small class="iv-lb">Ditagihkan kepada</small><b class="iv-nm">${H(d.nama)}</b>
+    <ul class="iv-meta">${d.univ?`<li>${H(d.univ)}</li>`:''}${d.wa?`<li>${H(d.wa)}</li>`:''}${d.email?`<li>${H(d.email)}</li>`:''}</ul></div>
+   <div class="iv-box iv-st"><small class="iv-lb">Status</small><span class="iv-pill ${lunas?'ok':''}">${lunas?'Lunas':'Belum lunas'}</span><small class="iv-wait">Menunggu konfirmasi admin</small></div>
+  </div>
+  <div class="iv-sess"><div><small class="iv-lb">Tanggal</small><b>${H(tglL)}</b></div><div><small class="iv-lb">Jam</small><b>${jam}</b></div>${d.lokasi?`<div><small class="iv-lb">Lokasi</small><b>${H(d.lokasi)}</b></div>`:''}</div>
+  <div class="iv-tbl">
+   <div class="iv-th"><span>Deskripsi</span><span>Jumlah</span></div>
+   <div class="iv-tr"><div class="iv-td"><b>Paket ${H(d.paket)}</b>${fit.length?`<ul class="iv-ul">${fit.map(x=>`<li>${H(x)}</li>`).join('')}</ul>`:''}</div><b class="iv-amt">${IDR(d.harga)}</b></div>
+   <div class="iv-tf">
+    <div class="iv-row"><span>Subtotal</span><b>${IDR(d.harga)}</b></div>
+    <div class="iv-row"><span>DP dibayar</span><b class="iv-paid">− ${IDR(d.masuk)}</b></div>
+   </div>
+  </div>
+  <div class="iv-due ${lunas?'ok':''}"><span>${lunas?'Lunas':'Sisa tagihan'}</span><b>${lunas?'Terima kasih':IDR(sisa)}</b></div>
+  ${!lunas?`<div class="iv-rek"><small class="iv-lb">Pelunasan via transfer ke</small><div class="iv-rks">${(rk.length?rk:[{b:'',n:'Hubungi admin',a:''}]).map(r=>`<div class="iv-rk">${r.b?`<small>${H(r.b)}</small>`:''}<b>${H(r.n)}</b>${r.a?`<span>${H(r.a)}</span>`:''}</div>`).join('')}</div></div>`:''}
+  <p class="iv-foot">Simpan invoice ini sebagai bukti booking. Terima kasih sudah memilih Halona ✨</p>
+ </div>`;
  $('#wa').before(card);
+
  try{
-  if(!window.jspdf)throw Error('lib');
+  if(!window.jspdf)await loadJsPDF();if(!window.jspdf)throw Error('lib');
   const doc=new window.jspdf.jsPDF({unit:'pt',format:'a4'}),W=595.28,M=36,R=W-M,{AC,BL,LT}=warna(),PN='#f4f6fb',TX='#14121f',MU='#7b8499',BD='#e4e7ee',
    lab=(t,x,y,al)=>{doc.setFont('helvetica','normal');doc.setFontSize(7.5);doc.setTextColor(MU);doc.setCharSpace(.6);doc.text(t,x,y,al?{align:al}:undefined);doc.setCharSpace(0)},
    txt=(t,x,y,o={})=>{doc.setFont('helvetica',o.b?'bold':'normal');doc.setFontSize(o.s||9.5);doc.setTextColor(o.c||TX);doc.text(String(t),x,y,o.al?{align:o.al}:undefined)};
@@ -503,7 +622,7 @@ async function invoice(d,id){
   const cy=123;doc.setFillColor(PN);doc.roundedRect(M,cy,369,120,14,14,'F');doc.roundedRect(417,cy,142,120,14,14,'F');
   lab('DITAGIHKAN KEPADA',M+16,cy+22);let y=cy+40;
   doc.setFont('helvetica','bold');doc.setFontSize(13);doc.splitTextToSize(String(d.nama),337).slice(0,2).forEach(l=>{txt(l,M+16,y,{b:1,s:13});y+=16});y+=2;
-  [d.univ,tglL+' · '+d.pukul+' WIB',d.lokasi,d.wa].filter(Boolean).forEach(l=>{if(y>cy+112)return;txt(doc.splitTextToSize(String(l),337)[0],M+16,y,{c:'#4a5164'});y+=13.5});
+  [d.univ,tglL+' · '+String(d.pukul).replace(':','.')+(d.selesai?' - '+d.selesai:'')+' WIB',d.lokasi,d.wa].filter(Boolean).forEach(l=>{if(y>cy+112)return;txt(doc.splitTextToSize(String(l),337)[0],M+16,y,{c:'#4a5164'});y+=13.5});
   lab('STATUS',488,cy+46,'center');const pt=lunas?'LUNAS':'BELUM LUNAS';doc.setFont('helvetica','bold');doc.setFontSize(10);const pw=doc.getTextWidth(pt)+30;
   doc.setFillColor(lunas?'#dff3e4':'#fde8e8');doc.roundedRect(488-pw/2,cy+58,pw,22,11,11,'F');txt(pt,488,cy+72.5,{b:1,s:10,c:lunas?'#1d7a3a':'#e5484d',al:'center'});
   /* tabel */
@@ -526,10 +645,10 @@ async function invoice(d,id){
   y+=bh+22;txt('Status: menunggu konfirmasi admin. Jadwal pasti setelah DP dicek.',W/2,y,{s:8.5,c:MU,al:'center'});
   txt('Terima kasih atas kepercayaan Anda · Halona Graduations',W/2,817,{s:8.5,c:MU,al:'center'});
   const url=URL.createObjectURL(doc.output('blob')),nm='Invoice-Halona-'+no+'.pdf',a=document.createElement('a'),b2=document.createElement('a');
-  a.className='btn is-dl';a.href=url;a.download=nm;a.textContent='Download invoice PDF (opsional)';
-  b2.className='is-lihat';b2.href=url;b2.target='_blank';b2.rel='noopener';b2.textContent='Lihat PDF di tab baru';
+  a.className='btn is-dl';a.href=url;a.download=nm;a.innerHTML='<svg viewBox="0 0 24 24" width=18 height=18 fill=none stroke=currentColor stroke-width=2 stroke-linecap=round stroke-linejoin=round><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Download invoice PDF';
+  b2.className='is-lihat';b2.href=url;b2.target='_blank';b2.rel='noopener';b2.textContent='Buka PDF di tab baru';
   $('#wa').before(a,b2);
- }catch(e){const p=document.createElement('p');p.className='is-note';p.textContent='Booking sudah masuk, tapi file invoice PDF belum bisa dibuat. Hubungi admin lewat WhatsApp.';$('#wa').before(p)}
+ }catch(e){const a=document.createElement('button');a.type='button';a.className='btn is-dl';a.innerHTML='<svg viewBox="0 0 24 24" width=18 height=18 fill=none stroke=currentColor stroke-width=2 stroke-linecap=round stroke-linejoin=round><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Simpan invoice (PDF)';a.onclick=()=>window.print();const n=document.createElement('small');n.className='is-lihat';n.textContent='Pilih "Simpan sebagai PDF" di jendela cetak';$('#wa').before(a,n)}
 }
 const SATU={nol:0,kosong:0,satu:1,dua:2,tiga:3,empat:4,lima:5,enam:6,tujuh:7,delapan:8,sembilan:9,sepuluh:10,sebelas:11};
 function angka(s){let t=0,n=0,a=0;for(const w of s.toLowerCase().replace(/(\d)\.(?=\d{3})/g,'$1').replace(/se(ratus|ribu)/g,'satu $1').match(/\d+|[a-z]+/g)||[]){
