@@ -816,4 +816,19 @@ function upd(){if(busy)return;busy=1;try{const s0=tm(pukul.value),p=pakNow(),d=d
 document.addEventListener('change',e=>{if(e.target&&e.target.name==='paket')setTimeout(upd)});
 new MutationObserver(()=>setTimeout(upd)).observe($('#pk'),{childList:true});upd();window.hlEnd=upd})();
 </script>
+<script>/* ===== huruf besar otomatis: "dava, s.pd" -> "Dava, S.Pd" ===== */
+(()=>{const KECIL=new Set(['dan','di','ke','of','the','and','&']),SINGKAT=new Set(['ugm','uny','uii','uad','umy','uin','itb','its','ipb','ui','ums','umm','uns','unnes','undip','unair','unpad','unsoed','upn','upnvy','unej','unesa','unj','uty','ust','usd','sttkd','stie','stmik','iain','isi','poltekkes','amikom','tni','au','ad','polri','stikes','stmikom','unu','unisa','uksw','ukdw','uajy','uny','ugm','gor','gsp','kpu','ukm','pgri','upy','uwm','ump','ump','unimma','iain'] );
+ const PARTIKEL=new Set(['de','da','van','von','der','den','la','le','du','dos','bin','binti','al','el','ter']);
+ const kata=(w,i,singkat)=>{if(!w)return w;const lo=w.toLowerCase();
+  if(singkat&&(SINGKAT.has(lo.replace(/[^a-z]/g,''))))return w.toUpperCase();
+  if(singkat&&/^[A-Z0-9.&-]{2,10}$/.test(w)&&/[A-Z]{2}/.test(w))return w; /* singkatan kampus yang sudah diketik kapital, mis. UGM */
+  if(!singkat&&PARTIKEL.has(w))return w; /* nama unik: "de Vera" -> "de" tetap kecil kalau diketik kecil */
+  if(i>0&&KECIL.has(lo))return lo;
+  return lo.replace(/(^|[.\-'(\/])([a-z])/g,(m,a,b)=>a+b.toUpperCase())};
+ const rapi=(s,singkat,cur)=>{let pos=0;return s.split(/(\s+)/).map((w,i)=>{const st=pos;pos+=w.length;if(/^\s+$/.test(w))return w;if(cur!=null&&cur>=st&&cur<=pos)return w; /* kata yang sedang diketik dirapikan setelah spasi */return kata(w,i,singkat)}).join('')};
+ const F={nama:0,univ:1,fak:1,lokasi:1,mua:1,attire:1};
+ Object.keys(F).forEach(n=>{const el=document.querySelector(`[name=${n}]`);if(!el)return;
+  const go=live=>{const v=el.value,r=rapi(v,F[n],live===1?el.selectionStart:null);if(r===v)return;const a=el.selectionStart,b=el.selectionEnd;el.value=r;try{if(document.activeElement===el)el.setSelectionRange(a,b)}catch(e){}};
+  el.addEventListener('input',e=>{if(e.isComposing)return;go(1)});el.addEventListener('change',()=>go());el.addEventListener('blur',()=>go())})})();
+</script>
 </body></html>
