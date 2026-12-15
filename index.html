@@ -881,17 +881,17 @@ new MutationObserver(()=>setTimeout(upd)).observe($('#pk'),{childList:true});upd
 <script>/* ===== kalender pilih tanggal ===== */
 (()=>{const inp=document.querySelector('[name=tgl]');if(!inp)return;const lab=inp.closest('label'),strip=document.querySelector('.pilih.hari');
  const z=n=>String(n).padStart(2,'0'),ymd=d=>d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
- const BL=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'],HR=['Sen','Sel','Rab','Kam','Jum','Sab','Min'];
+ const BL=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'],HR=['Min','Sen','Sel','Rab','Kam','Jum','Sab'];
  const box=document.createElement('div');box.className='kal w';box.setAttribute('role','group');box.setAttribute('aria-label','Pilih tanggal foto');
  const cap=document.createElement('p');cap.className='cap kal-cap';cap.textContent='Pilih tanggal';
  if(strip){const c=strip.previousElementSibling;if(c&&c.classList.contains('cap'))c.hidden=true;strip.hidden=true;strip.before(cap,box)}else lab.before(cap,box);
  lab.classList.add('kal-asli');const jl=document.querySelector('[name=pukul]');if(jl)jl.closest('label').classList.add('w');
  let view=(()=>{const d=inp.value?new Date(inp.value+'T00:00'):new Date();return new Date(d.getFullYear(),d.getMonth(),1)})();
- function draw(){const min=inp.min||ymd(new Date()),y=view.getFullYear(),m=view.getMonth(),first=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate(),today=ymd(new Date());
+ function draw(){const min=inp.min||ymd(new Date()),y=view.getFullYear(),m=view.getMonth(),first=new Date(y,m,1).getDay(),n=new Date(y,m+1,0).getDate(),today=ymd(new Date());
   const prevOk=ymd(new Date(y,m,0))>=min;let h=`<div class="kal-h"><button type="button" class="kal-nav" data-d="-1" ${prevOk?'':'disabled'} aria-label="Bulan sebelumnya">‹</button><b>${BL[m]} ${y}</b><button type="button" class="kal-nav" data-d="1" aria-label="Bulan berikutnya">›</button></div><div class="kal-g">`;
-  h+=HR.map((x,i)=>`<span class="kal-w${i>4?' we':''}">${x}</span>`).join('');
+  h+=HR.map((x,i)=>`<span class="kal-w${i%6===0?' we':''}">${x}</span>`).join('');
   for(let i=0;i<first;i++)h+='<i></i>';
-  for(let d=1;d<=n;d++){const v=y+'-'+z(m+1)+'-'+z(d),off=v<min,we=((first+d-1)%7)>4;
+  for(let d=1;d<=n;d++){const v=y+'-'+z(m+1)+'-'+z(d),off=v<min,we=((first+d-1)%7)%6===0;
    h+=`<button type="button" class="kal-d${v===inp.value?' on':''}${v===today?' td':''}${we?' we':''}" data-v="${v}" ${off?'disabled':''} aria-pressed="${v===inp.value}">${d}</button>`}
   h+='</div>';
   const sel=inp.value?new Date(inp.value+'T00:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'';
