@@ -394,6 +394,56 @@ footer{font-size:11.5px}
 .nota-in{animation:notain .5s var(--spring)}
 @keyframes notain{from{opacity:0;transform:scale(.92)}}
 @media print{body *{visibility:hidden!important}.nota,.nota *{visibility:visible!important}.nota{position:absolute;left:0;top:0;width:100%;max-width:none;box-shadow:none}.bar,#ld{display:none!important}}
+
+/* ===== v3: ringan (tanpa blur) + pelunasan modern ===== */
+#ld{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(10,16,30,.5)}
+.bar{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:var(--card)!important}
+.btn{box-shadow:0 8px 18px -12px var(--accent)}
+.seg{background:var(--bg)}
+.pane.on,.step.on{animation:none}
+.card,.p,.ao-r{contain:layout paint}
+/* pelunasan */
+.lx{max-width:860px;margin:0 auto}
+.lban{position:relative;overflow:hidden;border-radius:26px;padding:26px 26px 24px;background:linear-gradient(135deg,#1f6bf0 0%,#2b7fff 45%,#62b8ff 100%);color:#fff;box-shadow:0 20px 40px -26px #1f6bf0}
+.lban:before,.lban:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.lban:before{width:320px;height:320px;right:-90px;top:-150px;background:radial-gradient(circle,rgba(255,255,255,.28),rgba(255,255,255,0) 70%)}
+.lban:after{width:220px;height:220px;left:-70px;bottom:-130px;background:radial-gradient(circle,rgba(255,255,255,.18),rgba(255,255,255,0) 70%)}
+.lban .wm{position:absolute;right:18px;bottom:-26px;width:150px;height:150px;opacity:.12;filter:brightness(0) invert(1);pointer-events:none}
+.lban>*{position:relative;z-index:1}
+.lban .hi{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.18);font-size:11.5px;font-weight:600}
+.lban h2{margin:12px 0 4px;font-size:clamp(21px,3vw,27px);font-weight:600;letter-spacing:-.03em;line-height:1.2}
+.lban p{margin:0;opacity:.9;font-size:13px;max-width:440px}
+.lsearch{display:flex;gap:8px;margin-top:18px;max-width:460px;padding:5px;border-radius:99px;background:#fff;box-shadow:0 10px 24px -14px rgba(0,0,0,.35)}
+.lsearch input{flex:1;min-width:0;height:42px;border:0;outline:0;background:none;padding:0 14px;font-size:15px;color:#1d1d1f}
+.lsearch .btn{height:42px;min-width:0;padding:0 18px;box-shadow:none}
+.lban .err{color:#fff;background:rgba(229,72,77,.85);display:inline-block;padding:6px 12px;border-radius:12px;margin-top:10px}
+.lban .err:empty{display:none}
+.lsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.lsteps div{padding:14px;border-radius:18px;background:var(--card);box-shadow:var(--shadow);font-size:12px;color:var(--muted)}
+.lsteps b{display:block;color:var(--text);font-size:13px;margin:6px 0 2px}
+.lsteps i{width:28px;height:28px;border-radius:10px;display:grid;place-items:center;background:var(--soft);color:var(--accent);font-style:normal;font-weight:700;font-size:12.5px}
+.lbill-top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:14px}
+.lbill-top small{display:block;font-size:12px;opacity:.85}
+.lbill-top .amt{font-size:clamp(28px,4.4vw,38px);font-weight:700;letter-spacing:-.04em;line-height:1.1}
+.lbill-top .pill{padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.18);font-size:12px;font-weight:600}
+.lprog{margin-top:14px;height:8px;border-radius:99px;background:rgba(255,255,255,.25);overflow:hidden}
+.lprog i{display:block;height:100%;border-radius:99px;background:#fff;transition:width .8s var(--spring)}
+.lprog-t{display:flex;justify-content:space-between;margin-top:6px;font-size:11.5px;opacity:.9}
+.lmeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.lmeta span{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:12px;background:rgba(255,255,255,.16);font-size:12px;font-weight:600}
+.lmeta svg{width:14px;height:14px;opacity:.9}
+.lother{margin-top:10px;font-size:12px;opacity:.95}
+.lother button{border:0;background:none;color:#fff;font-weight:700;text-decoration:underline;padding:0;font-size:12px}
+.lb{margin:10px 0 0}
+.lb-i{background:rgba(255,255,255,.14);color:#fff}.lb-i small,.lb-i .s{color:rgba(255,255,255,.85)}.lb-i .s b{color:#fff}
+.lb-i.on{background:rgba(255,255,255,.26);border-color:#fff}
+.lgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:14px;margin-top:14px;align-items:start}
+.lcard{background:var(--card);border-radius:22px;padding:18px;box-shadow:var(--shadow)}
+.lcard h3{display:flex;align-items:center;gap:8px;margin:0 0 12px;font-size:14.5px;font-weight:600}
+.lcard h3 i{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;background:var(--soft);color:var(--accent);font-style:normal;font-size:12px;font-weight:700}
+.lcard .hint2{margin:10px 0 0;font-size:12px;color:var(--muted)}
+.lnote2{margin-top:14px;padding:11px 14px;border-radius:14px;background:var(--beige);color:var(--beige-ink);font-size:12.5px}
+@media (max-width:760px){.lgrid{grid-template-columns:1fr}.lsteps{grid-template-columns:1fr}.lsteps div{display:flex;gap:10px;align-items:center}.lsteps b{margin:0}.lban{padding:22px 18px 20px;border-radius:24px}}
 </style>
 </head>
 <body>
@@ -478,27 +528,40 @@ footer{font-size:11.5px}
 
 <!-- ================= PELUNASAN ================= -->
 <div class="pane" id="p-lunas">
- <div class="lwrap" id="lForm" style="max-width:560px;margin:0 auto">
-  <section class="card" id="l1">
-   <div class="st-h"><span class="st-n">1</span><div><h2>Cari booking kamu</h2><p>Cukup masukkan nomor WhatsApp yang dipakai saat booking.</p></div></div>
-   <div class="g"><label class="f w">Nomor WhatsApp<input class="in" id="lwa" type="tel" inputmode="tel" placeholder="08xxxxxxxxxx" autocomplete="tel"></label></div>
-   <div class="act"><button type="button" class="btn" id="lcek">Cari booking</button></div>
-   <p class="err" id="le1"></p>
-  </section>
-  <section class="card" id="l2" hidden>
-   <div class="st-h"><span class="st-n">2</span><div><h2>Bayar pelunasan</h2><p>Transfer ke rekening di bawah, unggah bukti, lalu kirim.</p></div></div>
-   <div class="lb" id="lList"></div>
-   <div class="tag"><div class="t"><small>Sisa tagihan</small><b id="lsisa">Rp0</b><span id="lnama"></span></div></div>
-   <div class="bill" id="lbill"></div>
-   <div class="note" id="lnote" hidden></div>
-   <div class="rek" id="rek2"></div>
-   <div class="g">
-    <label class="f w">Jumlah transfer<input class="in" id="lnom" inputmode="numeric" autocomplete="off"><span class="chips" id="lnc"></span></label>
-    <div class="w"><label class="drop" id="ldrop"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg></i><span><b id="ldropT">Unggah bukti pelunasan</b><small id="ldropS">JPG, PNG, atau PDF · maks 5 MB</small></span><input type="file" id="lbukti" accept="image/jpeg,image/png,image/webp,application/pdf"></label></div>
-    <label class="f w"><span>Catatan <em>(opsional)</em></span><input class="in" id="lcat" maxlength="200"></label>
+ <div class="lx" id="lForm">
+  <section id="l1">
+   <div class="lban"><img class="wm" src="" alt="">
+    <span class="hi">💳 Pelunasan</span>
+    <h2>Lunasi sesi wisudamu dalam 1 menit</h2>
+    <p>Masukkan nomor WhatsApp yang kamu pakai saat booking. Tagihanmu langsung muncul.</p>
+    <div class="lsearch"><input id="lwa" type="tel" inputmode="tel" placeholder="08xxxxxxxxxx" autocomplete="tel" aria-label="Nomor WhatsApp"><button type="button" class="btn" id="lcek">Cari</button></div>
+    <p class="err" id="le1"></p>
    </div>
-   <div class="act"><button type="button" class="btn sec" id="lganti">Ganti nomor</button><button type="button" class="btn" id="lkirim">Kirim pelunasan</button></div>
-   <p class="err" id="le2"></p>
+   <div class="lsteps"><div><i>1</i><span><b>Cek tagihan</b>Dari nomor WhatsApp</span></div><div><i>2</i><span><b>Transfer</b>Ke rekening Halona</span></div><div><i>3</i><span><b>Unggah bukti</b>Nota langsung jadi</span></div></div>
+  </section>
+  <section id="l2" hidden>
+   <div class="lban"><img class="wm" src="" alt="">
+    <span class="hi" id="lhi">Hai!</span>
+    <div class="lbill-top"><div><small>Sisa tagihan</small><div class="amt" id="lsisa">Rp0</div></div><span class="pill" id="lpaket"></span></div>
+    <div class="lprog"><i id="lbar" style="width:0"></i></div>
+    <div class="lprog-t"><span id="lpaid"></span><span id="ltot"></span></div>
+    <div class="lmeta" id="lmeta"></div>
+    <div class="lother" id="lother"></div>
+    <div class="lb" id="lList" hidden></div>
+   </div>
+   <div class="lnote2" id="lnote" hidden></div>
+   <div class="lgrid">
+    <div class="lcard"><h3><i>1</i>Transfer ke</h3><div class="rek" id="rek2" style="margin:0"></div><p class="hint2">Ketuk "Salin" untuk menyalin nomor rekening.</p></div>
+    <div class="lcard"><h3><i>2</i>Kirim bukti pembayaran</h3>
+     <div class="g">
+      <label class="f w">Jumlah transfer<input class="in" id="lnom" inputmode="numeric" autocomplete="off"><span class="chips" id="lnc"></span></label>
+      <div class="w"><label class="drop" id="ldrop"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg></i><span><b id="ldropT">Unggah bukti pelunasan</b><small id="ldropS">JPG, PNG, atau PDF · maks 5 MB</small></span><input type="file" id="lbukti" accept="image/jpeg,image/png,image/webp,application/pdf"></label></div>
+      <label class="f w"><span>Catatan <em>(opsional)</em></span><input class="in" id="lcat" maxlength="200"></label>
+     </div>
+     <div class="act"><button type="button" class="btn sec" id="lganti">Ganti nomor</button><button type="button" class="btn" id="lkirim">Kirim pelunasan</button></div>
+     <p class="err" id="le2"></p>
+    </div>
+   </div>
   </section>
  </div>
  <section class="ok" id="okL" hidden>
@@ -518,7 +581,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const num=s=>+String(s==null?'':s).replace(/\D/g,'')||0,rp=n=>'Rp'+Math.round(+n||0).toLocaleString('id-ID'),fmtRp=s=>{const n=num(s);return n?rp(n):''};
 const z=n=>String(n).padStart(2,'0'),esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function toast(t,ms){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),ms||2600)}
-$('#yr').textContent=new Date().getFullYear();
+$('#yr').textContent=new Date().getFullYear();$$('.wm').forEach(i=>i.src=($('.brand img')||{}).src||'');
 /* tema */
 $('#theme').onclick=()=>{const t=document.documentElement.getAttribute('data-theme')=='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('halona-theme',t)}catch(e){}};
 addEventListener('scroll',()=>$('#nav').classList.toggle('sc',scrollY>8),{passive:true});
@@ -545,7 +608,8 @@ const waAdmin=()=>String(C.wa||'628980006244').replace(/\D/g,'').replace(/^0/,'6
 let TAB=/pelunasan|lunas/i.test(location.hash)?'lunas':'book';
 function setTab(t){TAB=t;$('#seg').dataset.t=t;$$('#seg button').forEach(b=>b.classList.toggle('on',b.dataset.t==t));
  $('#p-book').classList.toggle('on',t=='book');$('#p-lunas').classList.toggle('on',t=='lunas');
- history.replaceState(null,'',t=='lunas'?'#pelunasan':location.pathname+location.search);bar()}
+ history.replaceState(null,'',t=='lunas'?'#pelunasan':location.pathname+location.search);
+ $('.hero h1').innerHTML=t=='lunas'?'Pelunasan <span class="hl">sesi wisudamu</span>':'Booking <span class="hl">sesi wisudamu</span>';$('.hero p').textContent=t=='lunas'?'Cek tagihan, transfer, unggah bukti. Nota langsung jadi.':'Pilih paket, isi jadwal, transfer DP. Selesai dalam 3 langkah.';bar()}
 $$('#seg button').forEach(b=>b.onclick=()=>{setTab(b.dataset.t);scrollTo({top:0,behavior:'smooth'})});
 
 /* ---------- state booking ---------- */
@@ -700,26 +764,32 @@ const jamL=b=>b.pukul?String(b.pukul).replace(':','.')+(b.selesai?'–'+String(b
 const netErr=e=>String(e.message||e).replace(/^Failed to fetch$|NetworkError.*|Load failed/,'Tidak bisa terhubung. Cek internet lalu coba lagi.');
 async function lunasCek(){const wa=$('#lwa').value;$('#le1').textContent='';
  if(String(wa).replace(/\D/g,'').length<9)return bad($('#lwa'),'Isi nomor WhatsApp yang dipakai saat booking.','#le1');
- const b=$('#lcek');b.disabled=true;b.textContent='Mencari…';
+ const b=$('#lcek');b.disabled=true;b.textContent='…';
  try{const r=await fetch(API,{method:'POST',body:JSON.stringify({action:'book',data:{jenis:'cek',wa}})});let j;try{j=await r.json()}catch(e){throw Error('Server tidak merespons dengan benar. Coba lagi sebentar.')}
   if(!j.ok&&/Data belum lengkap|tanggal foto/i.test(j.error||''))throw Error('Fitur pelunasan belum aktif di server. Admin perlu memperbarui Booking.gs (Deploy versi baru).');
   if(!j.ok)throw Error(j.error||'Booking tidak ditemukan');
   LL=Array.isArray(j.list)?j.list:[j];LWA=wa;if(!LL.length)throw Error('Booking tidak ditemukan');
   pilihBill((LL.find(x=>x.sisa>0)||LL[0]).id);$('#l1').hidden=true;$('#l2').hidden=false;scrollTo({top:0,behavior:'smooth'})}
  catch(e){$('#le1').textContent=netErr(e)}
- finally{b.disabled=false;b.textContent='Cari booking';bar()}}
-function pilihBill(id){LB=LL.find(x=>x.id==id)||LL[0];const b=LB;
- $('#lList').innerHTML=LL.length>1?LL.map(x=>`<button type="button" class="lb-i${x===b?' on':''}" data-id="${esc(x.id)}"><span class="t"><b>${esc(x.paket||'-')}</b><small>${esc(tglL(x.tgl))}</small></span><span class="s">${x.sisa>0?`sisa<br><b>${rp(x.sisa)}</b>`:'<b class="ok">Lunas</b>'}</span></button>`).join(''):'';
- $$('#lList .lb-i').forEach(x=>x.onclick=()=>pilihBill(x.dataset.id));
- $('#lsisa').textContent=b.sisa>0?rp(b.sisa):'Lunas';$('#lnama').textContent=b.nama;
- $('#lbill').innerHTML=`<div class="w"><small>Paket</small><b>${esc(b.paket||'-')}</b></div><div class="w"><small>Jadwal</small><b>${esc(tglL(b.tgl))}${b.pukul?' · '+esc(jamL(b)):''}</b>${b.lokasi?`<small style="margin-top:2px">${esc(b.lokasi)}</small>`:''}</div><div><small>Total</small><b>${rp(b.harga)}</b></div><div><small>Sudah dibayar</small><b>${rp(b.masuk)}</b></div>`;
+ finally{b.disabled=false;b.textContent='Cari';bar()}}
+function pilihBill(id){LB=LL.find(x=>x.id==id)||LL[0];const b=LB,lain=LL.length-1;
+ const nm=String(b.nama||'').split(',')[0].trim().split(' ')[0];
+ $('#lhi').textContent='Hai, '+(nm||'kak')+' 👋';
+ $('#lsisa').textContent=b.sisa>0?rp(b.sisa):'Lunas';$('#lpaket').textContent=b.paket||'-';
+ const pct=b.harga?Math.min(100,Math.round(b.masuk/b.harga*100)):0;$('#lbar').style.width='0';requestAnimationFrame(()=>requestAnimationFrame(()=>$('#lbar').style.width=pct+'%'));
+ $('#lpaid').textContent=rp(b.masuk)+' sudah dibayar';$('#ltot').textContent='Total '+rp(b.harga);
+ $('#lmeta').innerHTML=`<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>${esc(tglL(b.tgl))}</span>${b.pukul?`<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>${esc(jamL(b))}</span>`:''}${b.lokasi?`<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>${esc(b.lokasi)}</span>`:''}`;
+ $('#lother').innerHTML=lain?`Ada ${lain} booking lain dengan nomor ini. <button type="button" id="lotherB">${$('#lList').hidden?'Lihat':'Tutup'}</button>`:'';
+ $('#lList').innerHTML=lain?LL.map(x=>`<button type="button" class="lb-i${x===b?' on':''}" data-id="${esc(x.id)}"><span class="t"><b>${esc(x.paket||'-')}</b><small>${esc(tglL(x.tgl))}</small></span><span class="s">${x.sisa>0?`sisa<br><b>${rp(x.sisa)}</b>`:'<b>Lunas</b>'}</span></button>`).join(''):'';
+ $$('#lList .lb-i').forEach(x=>x.onclick=()=>{$('#lList').hidden=true;pilihBill(x.dataset.id)});
+ const ob=$('#lotherB');if(ob)ob.onclick=()=>{$('#lList').hidden=!$('#lList').hidden;ob.textContent=$('#lList').hidden?'Lihat':'Tutup'};
  const n=$('#lnote');n.hidden=!(b.menunggu||b.sisa<=0||b.belum);n.textContent=b.sisa<=0?'Tagihan ini sudah lunas. Terima kasih! 🎓':b.menunggu?'Ada '+b.menunggu+' bukti pelunasan yang sedang dicek admin. Kirim lagi hanya kalau ada transfer baru.':'Booking ini masih dicek admin. Pelunasan tetap bisa dikirim, admin akan memprosesnya bersama booking kamu.';
  $('#rek2').innerHTML=rekHTML();lnom.value=b.sisa>0?rp(b.sisa):'';
  $('#lnc').innerHTML=b.sisa>0?`<button type="button" class="on" data-v="${b.sisa}">Lunasi semua ${rp(b.sisa)}</button>`:'';
  $$('#lnc button').forEach(x=>x.onclick=()=>{lnom.value=rp(+x.dataset.v)});
  $('#lkirim').disabled=b.sisa<=0;bar()}
 $('#lcek').onclick=lunasCek;
-$('#lganti').onclick=()=>{$('#l2').hidden=true;$('#l1').hidden=false;LB=null;LL=[];bar();$('#lwa').focus()};
+$('#lganti').onclick=()=>{$('#l2').hidden=true;$('#l1').hidden=false;$('#lList').hidden=true;LB=null;LL=[];bar();$('#lwa').focus()};
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 function notaHTML(j,n){const lunas=j.sisa<=0,no='NL-'+String(j.tgl||'').replace(/-/g,'')+'-'+String(j.id||'').slice(-4).toUpperCase(),lg=(document.querySelector('.brand img')||{}).src||'';
  return `<div class="nota"><div class="nota-h">${lg?`<img src="${lg}" alt="">`:''}<div class="t"><b>Halona Graduations</b><small>Nota pembayaran</small></div><div class="no">No.<br><b>${esc(no)}</b></div></div>
